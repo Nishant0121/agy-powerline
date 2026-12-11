@@ -76,6 +76,10 @@ Yes. Each [GitHub release](https://github.com/wassim-azi/agy-powerline/releases)
 
 `npx agy-powerline uninstall` puts agy's own bar back; add `--delete` to remove the files it installed. See [Uninstalling](install.md#uninstalling).
 
+## How do I turn the bar off for one session?
+
+Start agy with `AGY_POWERLINE_DISABLE=1 agy` in bash or zsh (or `$env:AGY_POWERLINE_DISABLE = "1"; agy` in PowerShell). It only affects that session—nothing is uninstalled or changed, and sessions started without the variable still show the bar as usual. See [Hide the bar for one session](configuration.md#hide-the-bar-for-one-session) for details.
+
 ## Where do I report a bug or ask for a feature?
 
 In [GitHub issues](https://github.com/wassim-azi/agy-powerline/issues). For a bug, `npx agy-powerline report` writes a privacy-safe report to paste in ([Reporting a bug](troubleshooting.md#reporting-a-bug)).
